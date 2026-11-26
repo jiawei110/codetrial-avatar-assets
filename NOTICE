@@ -1,0 +1,19 @@
+Jim interviewer candidate, derived from Microsoft Rocketbox Business_Male_04.
+Copyright (c) 2020 Microsoft. Source asset released under the MIT License;
+the complete copyright and permission notice is preserved in LICENSE.
+
+Source revision: 0943055db6ec570bcef9f2c8b41c9e5467c808f9
+Source directory: Assets/Avatars/Professions/Business_Male_04
+Source repository: https://github.com/microsoft/Microsoft-Rocketbox
+VRM conversion: jiawei110
+
+Offline changes: lower-body geometry removal with the full humanoid skeleton
+retained, two 1024x1024 color textures, material calibration, reduced morph
+targets and a revised aa expression involving jaw appearance, lips, cheeks
+and tongue. The original Microsoft authorship is retained.
+
+Embedded VRM permission metadata is reproduced in metadata.json. Its licenseUrl
+is the standard VRM Public License 1.0 URL emitted by the exporter;
+otherLicenseUrl points to the pinned Microsoft MIT notice. This is the exact
+artifact already described in CodeTrial issue #795; the final metadata wording
+still requires maintainer review before adoption in CodeTrial.
