@@ -10,10 +10,15 @@ VRM conversion: jiawei110
 Offline changes: lower-body geometry removal with the full humanoid skeleton
 retained, two 1024x1024 color textures, material calibration, reduced morph
 targets and a revised aa expression involving jaw appearance, lips, cheeks
-and tongue. The original Microsoft authorship is retained.
+and tongue. v3 additionally retains left/right cheek-squint and outer-brow
+targets for restrained relaxed/happy expression bindings, with reduced
+listening eyelid droop. Jaw/blink shapes and embedded permission metadata are
+unchanged. The original Microsoft authorship is retained.
 
-Embedded VRM permission metadata is reproduced in metadata.json. Its licenseUrl
+Embedded VRM permission metadata is reproduced in metadata.json (v2) and
+metadata-v3.json (v3). Its licenseUrl
 is the standard VRM Public License 1.0 URL emitted by the exporter;
 otherLicenseUrl points to the pinned Microsoft MIT notice. This is the exact
-artifact already described in CodeTrial issue #795; the final metadata wording
-still requires maintainer review before adoption in CodeTrial.
+v2 artifact described in CodeTrial issue #795, with the v3 expression changes
+documented in README.md. The final metadata wording still requires maintainer
+review before adoption in CodeTrial.

@@ -1,0 +1,283 @@
+{
+  "bytes": 3524024,
+  "specVersion": "1.0",
+  "extensionsUsed": [
+    "KHR_materials_specular",
+    "VRMC_vrm"
+  ],
+  "materials": 2,
+  "materialDetails": [
+    {
+      "name": "m015_body",
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "m015_head",
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    }
+  ],
+  "meshes": 1,
+  "triangles": 6147,
+  "images": [
+    {
+      "name": "image-2",
+      "mimeType": "image/png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 1224086
+    },
+    {
+      "name": "image-4",
+      "mimeType": "image/png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 1132394
+    }
+  ],
+  "expressions": [
+    "aa",
+    "angry",
+    "blink",
+    "blinkLeft",
+    "blinkRight",
+    "ee",
+    "happy",
+    "ih",
+    "lookDown",
+    "lookLeft",
+    "lookRight",
+    "lookUp",
+    "neutral",
+    "oh",
+    "ou",
+    "relaxed",
+    "sad",
+    "surprised"
+  ],
+  "expressionDetails": {
+    "aa": {
+      "isBinary": false,
+      "morphTargetBinds": [
+        {
+          "index": 0,
+          "node": 80,
+          "weight": 1
+        }
+      ]
+    },
+    "angry": {
+      "isBinary": false,
+      "morphTargetBinds": []
+    },
+    "blink": {
+      "isBinary": false,
+      "morphTargetBinds": [
+        {
+          "index": 5,
+          "node": 80,
+          "weight": 1
+        },
+        {
+          "index": 6,
+          "node": 80,
+          "weight": 1
+        }
+      ]
+    },
+    "blinkLeft": {
+      "isBinary": false,
+      "morphTargetBinds": [
+        {
+          "index": 5,
+          "node": 80,
+          "weight": 1
+        }
+      ]
+    },
+    "blinkRight": {
+      "isBinary": false,
+      "morphTargetBinds": [
+        {
+          "index": 6,
+          "node": 80,
+          "weight": 1
+        }
+      ]
+    },
+    "ee": {
+      "isBinary": false,
+      "morphTargetBinds": []
+    },
+    "happy": {
+      "isBinary": false,
+      "morphTargetBinds": [
+        {
+          "index": 7,
+          "node": 80,
+          "weight": 0.8500000238418579
+        },
+        {
+          "index": 8,
+          "node": 80,
+          "weight": 0.8500000238418579
+        },
+        {
+          "index": 3,
+          "node": 80,
+          "weight": 0.3499999940395355
+        },
+        {
+          "index": 4,
+          "node": 80,
+          "weight": 0.3499999940395355
+        },
+        {
+          "index": 1,
+          "node": 80,
+          "weight": 0.10000000149011612
+        },
+        {
+          "index": 2,
+          "node": 80,
+          "weight": 0.10000000149011612
+        }
+      ]
+    },
+    "ih": {
+      "isBinary": false,
+      "morphTargetBinds": []
+    },
+    "lookDown": {
+      "isBinary": false,
+      "morphTargetBinds": []
+    },
+    "lookLeft": {
+      "isBinary": false,
+      "morphTargetBinds": []
+    },
+    "lookRight": {
+      "isBinary": false,
+      "morphTargetBinds": []
+    },
+    "lookUp": {
+      "isBinary": false,
+      "morphTargetBinds": []
+    },
+    "neutral": {
+      "isBinary": false,
+      "morphTargetBinds": []
+    },
+    "oh": {
+      "isBinary": false,
+      "morphTargetBinds": []
+    },
+    "ou": {
+      "isBinary": false,
+      "morphTargetBinds": []
+    },
+    "relaxed": {
+      "isBinary": false,
+      "morphTargetBinds": [
+        {
+          "index": 7,
+          "node": 80,
+          "weight": 0.20000000298023224
+        },
+        {
+          "index": 8,
+          "node": 80,
+          "weight": 0.20000000298023224
+        },
+        {
+          "index": 3,
+          "node": 80,
+          "weight": 0.10000000149011612
+        },
+        {
+          "index": 4,
+          "node": 80,
+          "weight": 0.10000000149011612
+        },
+        {
+          "index": 1,
+          "node": 80,
+          "weight": 0.05000000074505806
+        },
+        {
+          "index": 2,
+          "node": 80,
+          "weight": 0.05000000074505806
+        },
+        {
+          "index": 9,
+          "node": 80,
+          "weight": 0.03999999910593033
+        }
+      ]
+    },
+    "sad": {
+      "isBinary": false,
+      "morphTargetBinds": []
+    },
+    "surprised": {
+      "isBinary": false,
+      "morphTargetBinds": []
+    }
+  },
+  "humanBones": [
+    "chest",
+    "head",
+    "hips",
+    "leftEye",
+    "leftFoot",
+    "leftHand",
+    "leftLowerArm",
+    "leftLowerLeg",
+    "leftShoulder",
+    "leftToes",
+    "leftUpperArm",
+    "leftUpperLeg",
+    "neck",
+    "rightEye",
+    "rightFoot",
+    "rightHand",
+    "rightLowerArm",
+    "rightLowerLeg",
+    "rightShoulder",
+    "rightToes",
+    "rightUpperArm",
+    "rightUpperLeg",
+    "spine",
+    "upperChest"
+  ],
+  "meta": {
+    "allowAntisocialOrHateUsage": true,
+    "allowExcessivelySexualUsage": true,
+    "allowExcessivelyViolentUsage": true,
+    "allowPoliticalOrReligiousUsage": true,
+    "allowRedistribution": true,
+    "authors": [
+      "Microsoft Rocketbox",
+      "jiawei110 (VRM conversion)"
+    ],
+    "avatarPermission": "everyone",
+    "commercialUsage": "corporation",
+    "copyrightInformation": "Copyright (c) 2020 Microsoft",
+    "creditNotation": "required",
+    "licenseUrl": "https://vrm.dev/licenses/1.0/",
+    "modification": "allowModificationRedistribution",
+    "name": "Jim interviewer candidate",
+    "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+    "references": [
+      "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_04"
+    ],
+    "thirdPartyLicenses": "Microsoft Rocketbox Avatar Library, MIT License",
+    "version": "0.2.0-poc"
+  }
+}
